@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Linguagens mais usadas">
+  <style>
+    .repo { font: 600 16px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; fill: #3fb950; }
+    .title { font: 700 28px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .nome { font: 600 19px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .pct { font: 400 19px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; fill: #9da7b3; }
+  </style>
+  <rect x="1" y="1" width="1198" height="268" rx="14" fill="#161b22" stroke="#3d444d" stroke-width="2"/>
+  <text x="40" y="50" class="repo">79 repositórios</text>
+  <text x="40" y="86" class="title">Linguagens que mais uso</text>
+  <clipPath id="barra"><rect x="40" y="110" width="1120" height="18" rx="9"/></clipPath>
+  <g clip-path="url(#barra)"><rect x="40.00" y="110" width="499.75" height="18" fill="#3178c6"/><rect x="539.75" y="110" width="212.30" height="18" fill="#f1e05a"/><rect x="752.05" y="110" width="206.93" height="18" fill="#e34c26"/><rect x="958.98" y="110" width="85.72" height="18" fill="#4F5D95"/><rect x="1044.70" y="110" width="78.30" height="18" fill="#663399"/><rect x="1123.00" y="110" width="29.17" height="18" fill="#b07219"/><rect x="1152.17" y="110" width="4.16" height="18" fill="#c6538c"/><rect x="1156.33" y="110" width="3.67" height="18" fill="#89e051"/></g>
+  <circle cx="48.0" cy="179" r="8" fill="#3178c6"/><text x="66.0" y="185" class="nome">TypeScript</text><text x="290.0" y="185" text-anchor="end" class="pct">44.6%</text><circle cx="328.0" cy="179" r="8" fill="#f1e05a"/><text x="346.0" y="185" class="nome">JavaScript</text><text x="570.0" y="185" text-anchor="end" class="pct">19.0%</text><circle cx="608.0" cy="179" r="8" fill="#e34c26"/><text x="626.0" y="185" class="nome">HTML</text><text x="850.0" y="185" text-anchor="end" class="pct">18.5%</text><circle cx="888.0" cy="179" r="8" fill="#4F5D95"/><text x="906.0" y="185" class="nome">PHP</text><text x="1130.0" y="185" text-anchor="end" class="pct">7.7%</text><circle cx="48.0" cy="229" r="8" fill="#663399"/><text x="66.0" y="235" class="nome">CSS</text><text x="290.0" y="235" text-anchor="end" class="pct">7.0%</text><circle cx="328.0" cy="229" r="8" fill="#b07219"/><text x="346.0" y="235" class="nome">Java</text><text x="570.0" y="235" text-anchor="end" class="pct">2.6%</text><circle cx="608.0" cy="229" r="8" fill="#c6538c"/><text x="626.0" y="235" class="nome">SCSS</text><text x="850.0" y="235" text-anchor="end" class="pct">0.4%</text><circle cx="888.0" cy="229" r="8" fill="#89e051"/><text x="906.0" y="235" class="nome">Shell</text><text x="1130.0" y="235" text-anchor="end" class="pct">0.3%</text>
+</svg>

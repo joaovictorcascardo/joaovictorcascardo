@@ -8,6 +8,10 @@ Faço Análise e Desenvolvimento de Sistemas na Faminas e sou trainee de Java na
   <img src="https://skillicons.dev/icons?i=java,nodejs,express,ts,js,react,nextjs,tailwind,mysql,postgres,git,docker" alt="Java, Node.js, Express, TypeScript, JavaScript, React, Next.js, Tailwind, MySQL, PostgreSQL, Git, Docker" />
 </p>
 
+## Linguagens
+
+<img src="./assets/linguagens-dark.svg" alt="Porcentagem de cada linguagem nos meus repositórios" width="100%">
+
 ## Projetos
 
 <p>
